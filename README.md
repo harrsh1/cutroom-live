@@ -1,9 +1,9 @@
-# Cutroom Live
+# Cutroom Creator
 
-**[Open the studio](https://harrsh1.github.io/cutroom-live/)** · **[Present with a QR code](https://harrsh1.github.io/cutroom-live/?present=1)**
+**[Open the AI production and publishing workspace](https://strike-rubber-freeness.ngrok-free.dev/studio)**
 
-Free browser-based motion editor. Create a four-scene film, compose a soundtrack, remix a friend's cut or export a video. No credentials or payment required. This repository contains the public static distribution only.
+Create a private workspace, describe the video and choose included AI or your tested provider connections. Generate a private draft, or choose an authorized channel and configure approval, visibility and timing. The agent can repeat daily or weekly and verifies actual upload results.
 
-Films save in your browser on this device. A remix link includes the text, credit, visual settings and seed, but excludes private photos and recorded audio. Only optional AI actions send text to the capacity-limited inference service. If it's unavailable, use four lines and **Use my words**. Export is performed on the device using WebCodecs. Use a modern Chrome or Edge browser for best compatibility.
+This public repository hosts the entry point only. The production service runs on a separate HTTPS host. The hostname uses ngrok; if prompted, choose **Visit Site**. Social authorization depends on each provider's approval. Instagram access is currently restricted to permitted Meta app roles/testers and YouTube is not enabled on this host. Private generation does not require a social connection.
 
-See [third-party notices](NOTICES.txt).
+[Data controls](./privacy.txt) · [Notices](./NOTICES.txt)

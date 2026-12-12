@@ -1,0 +1,15 @@
+Cutroom Creator — Privacy and data controls
+Updated 12 December 2026
+
+Cutroom uses your login identifier, password hash, sessions, membership and workspace settings to run your account. A username account does not verify or collect an email address. Where email is available we use it for verification and recovery.
+
+Your prompts, references, brand information, generated media and publishing instructions are stored in your workspace. Workspace members can see shared projects according to their roles. Support messages are visible to platform support. Do not include passwords or credentials in a prompt or support ticket.
+
+The included generation service runs on Cutroom's host. If you select external providers, the service sends relevant instructions and media to those providers for the requested tasks. API credentials and OAuth grants are encrypted at rest. External provider charges are separate from any Cutroom subscription. Authorized source feeds can be used for research.
+
+Connecting a social account uses the platform's own authorization interface. Cutroom receives account identifiers, display names, authorizations and expiry information. With permission, the service sends a video and its metadata to your selected destination, confirms the upload and retrieves available performance measurements. An automatic publishing plan continues until stopped, held, completed or limited by quota. A private application draft is not an upload.
+
+Cutroom uses hosting, network relay, database and storage services to provide this application. Project data, usage and publication history remain stored until removed. Operational, payment or security records may need to be retained for accounting or dispute resolution. This service is a hosted beta.
+
+Disconnecting and deletion:
+Use Connected accounts → Disconnect to remove a stored social grant and stop pending deliveries. You can also revoke access from the social platform. Disconnecting does not remove posts already sent to that platform. For access, correction or deletion of your Cutroom workspace and associated social data, sign in and use Workspace settings → Contact workspace support. Include the workspace name and request type. Do not send passwords or tokens. Use your recovery code or email reset if you cannot sign in.

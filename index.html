@@ -2,16 +2,28 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-  <meta name="theme-color" content="#f8f8f5">
-  <meta name="description" content="Turn a line of text into a short, scored motion film. Create, remix and export directly in your browser. No account required.">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="referrer" content="no-referrer">
-  <meta property="og:title" content="Cutroom Live — Make a motion film">
-  <meta property="og:description" content="Write the idea. Pick the art direction. Make a short film in your browser.">
-  <link rel="icon" type="image/svg+xml" href="./assets/mark-DmcSMgdt.svg">
-  <title>Cutroom Live — Motion studio</title>
-  <script type="module" crossorigin src="./assets/index-0cBA9y0e.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-BsEOGglP.css">
+  <meta name="theme-color" content="#19382c">
+  <title>Cutroom — AI video production and social publishing</title>
+  <meta name="description" content="Create a workspace, describe a video and let Cutroom handle production, review and scheduling for your connected accounts.">
+  <style>
+    body{margin:0;min-height:100svh;display:grid;place-items:center;font:17px/1.5 system-ui,sans-serif;color:#f6f7ed;background:#18352b}
+    main{width:min(88%,700px);padding:3rem 0}b{font-size:1.8rem;letter-spacing:-.06em}h1{font-size:clamp(3rem,7vw,5.7rem);line-height:1;letter-spacing:-.065em;margin:2rem 0}
+    p{color:#d3ded3;max-width:55ch}a{display:inline-block;padding:14px 22px;border-radius:10px;background:#c5f688;color:#173223;font-weight:650;text-decoration:none}
+    small{display:block;color:#c0cebe;margin-top:24px;max-width:60ch}
+  </style>
 </head>
-<body><div id="root"></div></body>
+<body>
+  <main><b>cutroom</b><h1>One brief.<br>A full release schedule.</h1>
+  <p>Your private workspace for AI production, narrated videos, quality checks and scheduled uploads.</p>
+  <a href="https://strike-rubber-freeness.ngrok-free.dev/studio">Open Cutroom Creator →</a>
+  <small>Beta · The studio is hosted through ngrok. Choose Visit Site if prompted. Instagram authorization is currently limited to approved Meta testers. You can create and download drafts without a connected account.</small>
+  </main>
+  <script>
+    const target="https://strike-rubber-freeness.ngrok-free.dev/studio";
+    if(location.hash.startsWith("#cut="))location.replace("./motion.html"+location.hash);
+    else location.replace(target);
+  </script>
+</body>
 </html>
